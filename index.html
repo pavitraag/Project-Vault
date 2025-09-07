@@ -1,334 +1,343 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Project Vault</title>
-    <link rel="icon" href="assets/favicon_project-vault.png" type="image/png" />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap"
-      rel="stylesheet"
-    />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
-    />
-    <link rel="stylesheet" href="./style.css" />
-  </head>
-  <body>
-<!-- Mobile Menu -->
-
-    <div class="mobile-menu" id="mobileMenu">
-      <div class="mobile-menu-header">
-        <div class="nav-logo">Project Vault</div>
-        <div class="mobile-menu-close" id="mobileMenuClose">&times;</div>
-      </div>
-      <div class="mobile-menu-items">
-        <a href="./index.html" class="mobile-menu-link"
-          ><i class="fa-solid fa-house"></i> Home</a
-        >
-        <a href="./assets/html_files/aboutus.html" class="mobile-menu-link"
-          ><i class="fa-solid fa-circle-info"></i> About Us</a
-        >
-        <div class="mobile-submenu">
-          <div class="mobile-menu-link submenu-toggle">
-            <i class="fa-solid fa-icons"></i> Components
-            <i class="fa-solid fa-chevron-down arrow-icon"></i>
-          </div>
-
-          <div class="submenu-items">
-            <a href="./assets/html_files/website.html" class="mobile-menu-link"
-              >Webfolio</a
-            >
-            <a href="./assets/html_files/games.html" class="mobile-menu-link"
-              >Games</a
-            >
-            <a href="./assets/html_files/ml.html" class="mobile-menu-link"
-              >ML Projects</a
-            >
-          </div>
-        </div>
-        <a href="./faq.html" class="mobile-menu-link"
-          ><i class="fa-solid fa-question-circle"></i> FAQ</a
-        >
-        <a href="./assets/html_files/discussion.html" class="mobile-menu-link"
-          ><i class="fa-solid fa-comment"></i> Forum</a
-        >
-        <a href="./assets/html_files/contact.html" class="mobile-menu-link"
-          ><i class="fa-solid fa-phone"></i> Contact Us</a
-        >
-      </div>
-    </div>
-
-    <!-- Desktop Navigation -->
-
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Vault - Student Project Repository</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
     <nav>
-      <div class="nav-container">
-        <div class="nav-logo">Project Vault</div>
-        <div class="mobile-menu-toggle" id="mobileMenuToggle">
-          <span></span>
-          <span></span>
-          <span></span>
-        </div>
-        <div class="nav-right">
-<a href="./index.html" class="nav-link" style="box-shadow: 0 2px 10px rgba(0, 0, 0, 0.25)">
-  <i class="fa-solid fa-house"></i> Home
-</a>
-
-<a href="./assets/html_files/aboutus.html" class="nav-link" style="box-shadow: 0 2px 10px rgba(0, 0, 0, 0.25)">
-  <i class="fa-solid fa-circle-info"></i> About Us
-</a>
-
-<div class="dropdown">
-  <div class="dropdown-toggle nav-link" style="box-shadow: 0 2px 10px rgba(0, 0, 0, 0.25)">
-    <i class="fa-solid fa-icons"></i> Components ▾
-  </div>
-</div>
-
-            <div class="dropdown-content">
-              <a href="./assets/html_files/website.html">Webfolio</a>
-              <a href="./assets/html_files/games.html">Games</a>
-              <a href="./assets/html_files/ml.html">ML Projects</a>
+        <div class="nav-container">
+            <div class="nav-logo">Project Vault</div>
+            <div class="nav-right">
+                <div class="navbar">
+                    <a href="#home" class="nav-link">Home</a>
+                    <a href="#about" class="nav-link">About</a>
+                    <div class="dropdown">
+                        <a href="#projects" class="nav-link dropdown-toggle">Browse Projects <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content">
+                            <a href="#websites"><i class="fas fa-globe"></i> Websites</a>
+                            <a href="#games"><i class="fas fa-gamepad"></i> Games</a>
+                            <a href="#ml"><i class="fas fa-robot"></i> ML Projects</a>
+                        </div>
+                    </div>
+                    <a href="#upload" class="nav-link btn-upload">Upload Project</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                </div>
             </div>
-          </div>
-<a href="./faq.html" class="nav-link" style="box-shadow: 0 2px 10px rgba(0, 0, 0, 0.25)">
-  <i class="fa-solid fa-question-circle"></i> FAQ
-</a>
-
-<a href="./assets/html_files/discussion.html" class="nav-link" style="box-shadow: 0 2px 10px rgba(0, 0, 0, 0.25)">
-  <i class="fa-solid fa-comment"></i> Forum
-</a>
-
-<a href="./assets/html_files/contact.html" class="nav-link" style="box-shadow: 0 2px 10px rgba(0, 0, 0, 0.25)">
-  <i class="fa-solid fa-phone"></i> Contact Us
-</a>
-
+            <!-- Mobile Menu Toggle -->
+            <div class="mobile-menu-toggle" id="mobileMenuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
         </div>
-      </div>
+
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobileMenu">
+            <div class="mobile-menu-header">
+                <div class="nav-logo">Project Vault</div>
+                <div class="mobile-menu-close" id="mobileMenuClose">&times;</div>
+            </div>
+            <div class="mobile-menu-items">
+                <a href="#home" class="mobile-menu-link">Home</a>
+                <a href="#about" class="mobile-menu-link">About</a>
+                <div class="mobile-submenu">
+                    <div class="submenu-toggle">
+                        <span>Browse Projects</span>
+                        <i class="fas fa-chevron-down arrow-icon"></i>
+                    </div>
+                    <div class="submenu-items">
+                        <a href="#websites" class="mobile-menu-link">Websites</a>
+                        <a href="#games" class="mobile-menu-link">Games</a>
+                        <a href="#ml" class="mobile-menu-link">ML Projects</a>
+                    </div>
+                </div>
+                <a href="#upload" class="mobile-menu-link">Upload Project</a>
+                <a href="#contact" class="mobile-menu-link">Contact</a>
+            </div>
+        </div>
     </nav>
 
-   <header>
-  <div class="header-text">
-    <h1>Project Vault</h1>
-    <p>
-      Discover amazing projects across web development, gaming, and machine learning.
-    </p>
-    <p style="margin-top: 1rem; font-size: 1.1rem; opacity: 0.92;">
-      Whether you're a beginner looking for inspiration or a developer seeking reference projects, Project Vault is your one-stop solution.
-    </p>
-  </div>
-</header>
-
-    <main>
-      <div class="category-container">
-        <a class="category-card fade-in" href="#" style="animation-delay: 0.1s">
-          <h2>🌐 Static Websites</h2>
-          <p>
-            Explore beautiful, responsive websites built with modern web
-            technologies and best practices
-          </p>
-        </a>
-        <a class="category-card fade-in" href="#" style="animation-delay: 0.2s">
-          <h2>🎮 Games</h2>
-          <p>
-            Interactive games and entertainment projects showcasing creative
-            programming and user experience
-          </p>
-        </a>
-        <a class="category-card fade-in" href="#" style="animation-delay: 0.3s">
-          <h2>🤖 ML Projects</h2>
-          <p>
-            Cutting-edge machine learning applications and AI-powered solutions
-            for real-world problems
-          </p>
-        </a>
-      </div>
-
-      <div class="add-project-section send-message">
-        <div class="add-project-card">
-          <h2>Want to add your project?</h2>
-          <p>
-            If you have an amazing project that you would like to showcase,
-            please reach out to us!
-          </p>
-          <form
-            action="https://formsubmit.co/pavitraagopi@gmail.com"
-            method="POST"
-            class="add-project-form"
-          >
-            <div class="form-group">
-              <input
-                type="text"
-                name="projectName"
-                placeholder="Project Name"
-                required
-              />
+    <!-- Header -->
+    <header id="home">
+        <div class="header-content">
+            <h1>Project Vault</h1>
+            <p class="hero-description">
+                Discover amazing projects across web development, gaming, and machine learning.<br>
+                Whether you're a beginner looking for inspiration or a developer seeking reference projects, Project Vault is your one-stop solution.
+            </p>
+            <div class="header-buttons">
+                <a href="#projects" class="btn btn-primary">Browse Projects</a>
+                <a href="#upload" class="btn btn-secondary">Upload Your Project</a>
             </div>
-            <div class="form-group">
-              <input
-                type="url"
-                name="githubLink"
-                placeholder="GitHub Link"
-                required
-              />
-            </div>
-            <div class="form-group">
-              <input
-                type="url"
-                name="liveLink"
-                placeholder="Live Project Link"
-              />
-            </div>
-            <div class="form-group">
-              <input
-                type="text"
-                name="techStack"
-                placeholder="Tech Stack (e.g. React, Python)"
-                required
-              />
-            </div>
-            <div class="form-group">
-              <textarea
-                name="description"
-                placeholder="Project Description"
-                rows="3"
-                required
-              ></textarea>
-            </div>
-            <button type="submit" class="add-project-btn">Submit</button>
-          </form>
-
-          <!-- Action Buttons for Toasts -->
-          <div class="action-buttons">
-            <button class="action-btn" onclick="showToast('project')">New Project</button>
-            <button class="action-btn" onclick="showToast('comment')">New Comment</button>
-            <button class="action-btn" onclick="showToast('favorite')">Favorite / Like</button>
-          </div>
-
-        
-          <!-- Toast container (right-top corner) -->
-          <div id="toast-container" class="toast-container"></div>
-
-         </div> 
         </div>
-      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="container">
+                <h2 class="section-title">About Project Vault</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p class="lead">A collaborative platform where students showcase their innovative projects and learn from each other.</p>
+                        <p>Project Vault serves as a comprehensive repository for student projects across various domains. From web applications to machine learning models, our platform enables students to share their work, get feedback, and discover inspiration from peer projects.</p>
+                        <div class="features">
+                            <div class="feature-item">
+                                <i class="fas fa-upload"></i>
+                                <div>
+                                    <h4>Upload Projects</h4>
+                                    <p>Share your work with the community</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-search"></i>
+                                <div>
+                                    <h4>Discover & Learn</h4>
+                                    <p>Find inspiration from peer projects</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-comments"></i>
+                                <div>
+                                    <h4>Get Feedback</h4>
+                                    <p>Receive constructive feedback from community</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-star"></i>
+                                <div>
+                                    <h4>Rate & Review</h4>
+                                    <p>Help others discover quality projects</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <div class="container">
+                <h2 class="section-title">Browse Project Categories</h2>
+                <div class="category-container">
+                    <!-- Static Websites Card -->
+                    <div class="category-card">
+                        <div class="card-icon">
+                            <i class="fas fa-globe"></i>
+                        </div>
+                        <h3>
+                          <i class="fa-solid fa-globe"></i>
+                           Static Websites</h3>
+                        <p>Explore beautiful, responsive websites built with modern web technologies and best practices</p>
+                        <div class="project-stats">
+                            <span><i class="fas fa-project-diagram"></i> 150+ Projects</span>
+                        </div>
+                        <div class="card-footer">
+                            <a href="#websites" class="btn btn-outline">Browse Websites</a>
+                        </div>
+                    </div>
+
+                    <!-- Games Card -->
+                    <div class="category-card">
+                        <div class="card-icon">
+                            <i class="fas fa-gamepad"></i>
+                        </div>
+                        <h3><i class="fa-solid fa-gamepad"></i>
+                           Games</h3>
+                        <p>Interactive games and entertainment projects showcasing creative programming and user experience</p>
+                        <div class="project-stats">
+                            <span><i class="fas fa-project-diagram"></i> 85+ Projects</span>
+                        </div>
+                        <div class="card-footer">
+                            <a href="#games" class="btn btn-outline">Browse Games</a>
+                        </div>
+                    </div>
+
+                    <!-- ML Projects Card -->
+                    <div class="category-card">
+                        <div class="card-icon">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <h3>
+                          <i class="fa-solid fa-robot"></i>
+                           ML Projects</h3>
+                        <p>Cutting-edge machine learning applications and AI-powered solutions for real-world problems</p>
+                        <div class="project-stats">
+                            <span><i class="fas fa-project-diagram"></i> 120+ Projects</span>
+                        </div>
+                        <div class="card-footer">
+                            <a href="#ml" class="btn btn-outline">Browse ML Projects</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Upload Project Section -->
+        <section id="upload" class="section upload-section">
+            <div class="container">
+                <h2 class="section-title">Upload Your Project</h2>
+                <div class="upload-content">
+                    <div class="upload-info">
+                        <h3>Share Your Work with the Community</h3>
+                        <p>Ready to showcase your project? Upload it to Project Vault and let other students discover, learn from, and get inspired by your work.</p>
+                        <div class="upload-benefits">
+                            <div class="benefit-item">
+                                <i class="fas fa-eye"></i>
+                                <span>Get visibility for your work</span>
+                            </div>
+                            <div class="benefit-item">
+                                <i class="fas fa-users"></i>
+                                <span>Connect with fellow developers</span>
+                            </div>
+                            <div class="benefit-item">
+                                <i class="fas fa-trophy"></i>
+                                <span>Build your project portfolio</span>
+                            </div>
+                        </div>
+                    </div>
+                    <form id="upload-form" class="upload-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="project-title">Project Title</label>
+                                <input type="text" id="project-title" name="title" placeholder="Enter your project title" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="project-category">Category</label>
+                                <select id="project-category" name="category" required>
+                                    <option value="">Select Category</option>
+                                    <option value="website">Website</option>
+                                    <option value="game">Game</option>
+                                    <option value="ml">Machine Learning</option>
+                                    <option value="mobile">Mobile App</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="project-description">Project Description</label>
+                            <textarea id="project-description" name="description" placeholder="Describe your project, technologies used, and key features..." rows="4" required></textarea>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="github-link">GitHub Repository</label>
+                                <input type="url" id="github-link" name="github" placeholder="https://github.com/username/project">
+                            </div>
+                            <div class="form-group">
+                                <label for="live-demo">Live Demo URL</label>
+                                <input type="url" id="live-demo" name="demo" placeholder="https://yourproject.com">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="technologies">Technologies Used</label>
+                            <input type="text" id="technologies" name="technologies" placeholder="HTML, CSS, JavaScript, Python, React..." required>
+                        </div>
+                        <button type="submit" class="btn btn-primary">
+                            <span class="button-text"><i class="fas fa-upload"></i> Upload Project</span>
+                            <span class="loading" style="display: none;">
+                                <i class="fas fa-spinner fa-spin"></i> Uploading...
+                            </span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="container">
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <h3>Have Questions?</h3>
+                        <p>Need help with uploading your project or have suggestions for improving Project Vault? We'd love to hear from you!</p>
+                        <div class="contact-items">
+                            <div class="contact-item">
+                                <i class="fas fa-envelope"></i>
+                                <span>support@projectvault.com</span>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-question-circle"></i>
+                                <span>FAQ & Help Center</span>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fab fa-discord"></i>
+                                <span>Join our Discord Community</span>
+                            </div>
+                        </div>
+                    </div>
+                    <form id="contact-form" class="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">
+                            <span class="button-text">Send Message</span>
+                            <span class="loading" style="display: none;">
+                                <i class="fas fa-spinner fa-spin"></i>
+                            </span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
     </main>
 
+    <!-- Footer -->
     <footer>
-      <div class="footer-container">
-        <div class="footer-section company-info">
-          <h1 class="heading">Project Vault</h1>
-          <p>
-            Project Vault is a curated collection of diverse projects ranging
-            from stunning websites and interactive games to intelligent machine
-            learning applications.
-          </p>
-          <div class="social">
-            <a
-              class="message"
-              href="mailto:pavitraagopi@gmail.com"
-              target="_blank"
-              aria-label="Email"
-            >
-              <i class="fa-solid fa-envelope"></i>
-            </a>
-            <a
-              class="linkedin"
-              href="https://www.linkedin.com/in/pavitraa-g/"
-              target="_blank"
-              aria-label="LinkedIn"
-            >
-              <i class="fab fa-linkedin"></i>
-            </a>
-            <a
-              class="github"
-              href="https://www.github.com/pavitraag"
-              target="_blank"
-              aria-label="GitHub"
-            >
-              <i class="fab fa-github"></i>
-            </a>
-          </div>
-        </div>
-
-        <div class="footer-section quick-links">
-          <h1 class="heading">Quick Links</h1>
-          <ul class="footer-ul">
-            <li>
-              <a href="./index.html"><i class="fa-solid fa-house"></i> Home</a>
-            </li>
-            <li>
-              <a href="./assets/html_files/aboutus.html"
-                ><i class="fa-solid fa-circle-info"></i> About</a
-              >
-            </li>
-            <li>
-              <a href="#"><i class="fa-solid fa-icons"></i> Components</a>
-            </li>
-            <li>
-              <a href="./faq.html"
-                ><i class="fa-solid fa-question-circle"></i> FAQ</a
-              >
-            </li>
-            <li>
-              <a href="#"><i class="fa-solid fa-phone"></i> Contact</a>
-            </li>
-          </ul>
-        </div>
-
-        <div class="footer-section send-message">
-          <h1 class="heading">Keep In Touch</h1>
-          <form
-            id="contact-form"
-            name="Project Vault Contact"
-            autocomplete="off"
-          >
-            <div class="form-group group1">
-              <input
-                type="text"
-                id="name"
-                name="name"
-                placeholder="Your name"
-                autocomplete="name"
-                required
-              />
-              <input
-                type="email"
-                id="email"
-                name="email"
-                placeholder="Your email"
-                autocomplete="email"
-                required
-              />
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>Project Vault</h3>
+                <p>Empowering students to share, discover, and learn from innovative projects across various domains of technology.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Discord"><i class="fab fa-discord"></i></a>
+                    <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                </div>
             </div>
-            <div class="form-group">
-              <textarea
-                id="message"
-                name="message"
-                placeholder="Your message"
-                required
-              ></textarea>
-              <button type="submit">
-                <span class="button-text">SEND MESSAGE</span>
-                <div class="loading" style="display: none"></div>
-              </button>
-              <p style="color: white; margin-top: 10px">
-                We do not store your data. It will only be used to contact you
-                regarding your message.
-              </p>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#projects">Browse Projects</a></li>
+                    <li><a href="#upload">Upload Project</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
             </div>
-          </form>
+            <div class="footer-section">
+                <h3>Categories</h3>
+                <ul class="footer-links">
+                    <li><a href="#websites">Web Development</a></li>
+                    <li><a href="#games">Games</a></li>
+                    <li><a href="#ml">Machine Learning</a></li>
+                    <li><a href="#mobile">Mobile Apps</a></li>
+                </ul>
+            </div>
         </div>
-      </div>
-
-      <div class="copyright">
-        Created By Pavitraa ❤️ | © <span id="currentYear">2024</span> All Rights
-        Reserved
-      </div>
+        <div class="footer-bottom">
+            <p>&copy; <span id="currentYear">2025</span> Project Vault. Built by students, for students.</p>
+        </div>
     </footer>
 
-    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <!-- Toast Container -->
+    <div id="toast-container"></div>
 
+    <!-- Scripts -->
     <script src="script.js"></script>
-  </body>
+</body>
 </html>
